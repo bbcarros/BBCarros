@@ -74,7 +74,7 @@ em{font-style:normal;color:var(--y)}
 .offer li{padding:7px 0 7px 28px;position:relative;font-weight:600;border-bottom:1px solid rgba(0,0,0,.12)}
 .offer li::before{content:"✓";position:absolute;left:2px;font-weight:900}
 .price{text-align:center;margin:10px 0 18px}
-.price .de{font-size:15px}
+.price .de{font-size:17px;color:var(--mut)}.price .de s{text-decoration-thickness:2px}.price .tag{display:inline-block;background:var(--k);color:#fff;font:800 13px Montserrat;padding:4px 10px;border-radius:99px;margin-bottom:8px}
 .price .por{font:900 58px/1 Montserrat}
 .price .por small{font-size:24px;vertical-align:24px;margin-right:4px}
 .price .parc{font-weight:600}
@@ -211,8 +211,10 @@ footer a{color:var(--y)}
         <li>Checklist de documentos e transferência</li>
       </ul>
       <div class="price">
-        <div class="por"><small>R$</small>39,90</div>
-        <div class="parc">no Pix ou em até 9x no cartão</div>
+        <div class="tag">50% OFF · PREÇO DE LANÇAMENTO</div>
+        <div class="de">de <s>R$ 39,90</s> por</div>
+        <div class="por"><small>R$</small>19,90</div>
+        <div class="parc">no Pix ou no cartão</div>
       </div>
       <a class="btn buy" href="https://pay.kiwify.com.br/2kSNpDX">Quero o meu manual<small>Acesso imediato após o pagamento</small></a>
       <div class="pay">🔒 Pagamento seguro via Kiwify · Pix, cartão ou boleto</div>
@@ -232,9 +234,9 @@ footer a{color:var(--y)}
     <details><summary>É um livro físico?</summary><p>Não. É um ebook em PDF, para ler no celular, tablet ou computador. Se quiser, você pode imprimir os checklists.</p></details>
     <details><summary>Preciso entender de mecânica?</summary><p>Não. O manual foi escrito para quem não é do ramo. Ele mostra o que observar e quando chamar um profissional.</p></details>
     <details><summary>Serve para carro de loja e de particular?</summary><p>Sim. O manual cobre os cuidados nas duas situações, inclusive pagamento e transferência.</p></details>
-    <details><summary>Quais as formas de pagamento?</summary><p>Pix, cartão de crédito em até 9x ou boleto, com pagamento processado pela Kiwify.</p></details>
+    <details><summary>Quais as formas de pagamento?</summary><p>Pix, cartão de crédito ou boleto, com pagamento processado pela Kiwify.</p></details>
     <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. É só pedir o reembolso pela Kiwify.</p></details>
-    <a class="btn buy" href="https://pay.kiwify.com.br/2kSNpDX" style="margin-top:30px">Quero o manual por R$ 39,90</a>
+    <a class="btn buy" href="https://pay.kiwify.com.br/2kSNpDX" style="margin-top:30px">Quero o manual por R$ 19,90</a>
   </div>
 </section>
 
@@ -245,8 +247,9 @@ footer a{color:var(--y)}
   <p>© 2026 BBCarros. Todos os direitos reservados.</p>
 </footer>
 
-<div class="sticky" id="sticky"><a class="btn buy" href="https://pay.kiwify.com.br/2kSNpDX">Quero o manual · R$ 39,90</a></div>
+<div class="sticky" id="sticky"><a class="btn buy" href="https://pay.kiwify.com.br/2kSNpDX">Quero o manual · R$ 19,90</a></div>
 <script>
+document.querySelectorAll('a.buy').forEach(a=>{if(location.search)a.href+=location.search});
 const s=document.getElementById('sticky');
 addEventListener('scroll',()=>{s.classList.toggle('on',scrollY>window.innerHeight*0.9);},{passive:true});
 </script>
